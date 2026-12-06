@@ -1,0 +1,10 @@
+{
+  "name": "BND Arena",
+  "short_name": "BND Arena",
+  "description": "Play beyond with the BND House gaming clubhouse.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0811",
+  "theme_color": "#0a0811",
+  "icons": []
+}
