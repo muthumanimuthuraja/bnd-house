@@ -3,62 +3,110 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0c0c10">
-  <meta name="description" content="BND House is an India-first independent creative studio for gaming, music, film and culture.">
-  <title>BND House — Independent Creative Studio</title>
+  <meta name="theme-color" content="#0a0811">
+  <link rel="preload" href="/media/neon-hero.webp" as="image">
+  <meta name="description" content="BND Arena is an India-first gaming clubhouse. Explore the arcade, discover your next squad and follow BND House community events.">
+  <title>BND Arena — Play Beyond</title>
   <link rel="stylesheet" href="/src/style.css">
   <script type="module" src="/src/main.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="top shell">
-    <a class="brand" href="#" aria-label="BND House home">BND<span>✳</span><small>HOUSE</small></a>
-    <nav aria-label="Main navigation"><a href="#work">Explore</a><a href="#gaming">Gaming</a><a href="#studio">Studio</a></nav>
-    <a class="top-action" href="#collaborate">Collaborate ↗</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="brand" href="#" aria-label="BND Arena home"><span class="brand-icon" aria-hidden="true">✦</span><span>BND<span class="purple"> ARENA</span></span></a>
+      <nav aria-label="Main navigation"><a href="#discover">Discover</a><a href="#arcade">Arcade</a><a href="#events">Events</a><a href="#community">Community</a></nav>
+      <a class="button compact" href="#community">Create player card <span aria-hidden="true">›</span></a>
+    </div>
   </header>
-  <main id="main">
-    <section class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-art"></div>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="hero-title">
       <div class="hero-content">
-        <p class="eyebrow"><span></span> INDEPENDENT CREATIVE STUDIO · INDIA</p>
-        <h1 id="hero-title">PLAY.<br>CREATE.<br><em>REPEAT.</em></h1>
-        <p>Gaming, film, music and stories from an independent creative house in India.</p>
-        <div class="actions"><a class="button" href="#gaming">Enter Gaming <span aria-hidden="true">↗</span></a><a class="button secondary" href="#work">Explore the studio</a></div>
+        <p class="eyebrow"><span></span> THE BND HOUSE GAMING CLUB</p>
+        <h1 id="hero-title">PLAY<br><em>BEYOND.</em></h1>
+        <p>India-first gaming. Open to the world.<br>Train your reflexes, share your player card, and explore community events.</p>
+        <div class="actions"><a class="button" href="#arcade">Enter the arcade <span aria-hidden="true">›</span></a><a class="button secondary" href="#community">Explore community</a></div>
       </div>
     </section>
-
-    <section id="work" class="shell section">
-      <div class="section-head"><h2>Explore the house</h2><div class="filters" role="group" aria-label="Filter creative areas">
-        <button type="button" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" data-filter="play" aria-pressed="false">Gaming</button>
-        <button type="button" data-filter="media" aria-pressed="false">Media</button>
-      </div></div>
+    <section id="discover" class="section">
+      <div class="section-head">
+        <div><p class="eyebrow"><span></span> DISCOVER</p><h2>Pick your arena</h2></div>
+        <div class="filters" role="group" aria-label="Filter arena categories">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="competitive" aria-pressed="false">Competitive</button>
+          <button type="button" data-filter="casual" aria-pressed="false">Casual</button>
+          <button type="button" data-filter="community" aria-pressed="false">Community</button>
+        </div>
+      </div>
       <div class="grid">
-        <article class="card violet" data-category="play"><div class="shape" aria-hidden="true">✦</div><p>GAMING & LIVESTREAMS</p><h3>Gaming</h3><p>Explore gaming and try the reaction challenge.</p><a href="#gaming" aria-label="Explore gaming">↗</a></article>
-        <article class="card blue" data-category="media"><div class="shape" aria-hidden="true">◉</div><p>FILM & VIDEO</p><h3>Productions</h3><p>Original film, visual storytelling and creator-led video.</p></article>
-        <article class="card rose" data-category="media"><div class="shape" aria-hidden="true">≋</div><p>MUSIC & AUDIO</p><h3>Music studio</h3><p>Production, sound design and artist collaborations.</p></article>
-        <article class="card green" data-category="media"><div class="shape" aria-hidden="true">✧</div><p>TRAVEL & VLOGS</p><h3>Field notes</h3><p>Travel stories and perspectives from across India.</p></article>
+        <article class="card crimson" data-category="competitive">
+          <div class="card-art competitive-art"></div>
+          <div class="card-copy"><p>COMPETITIVE</p><h3>Ranked Ready</h3><a href="#arcade" aria-label="Ranked Ready arcade">›</a><span>Sharpen your reaction time and target control.</span></div>
+        </article>
+        <article class="card cyan" data-category="casual">
+          <div class="card-art casual-art"></div>
+          <div class="card-copy"><p>CASUAL</p><h3>Late Night Queue</h3><a href="#events" aria-label="Late Night Queue events">›</a><span>Discover the formats for relaxed community sessions.</span></div>
+        </article>
+        <article class="card lavender" data-category="community">
+          <div class="card-art community-art"></div>
+          <div class="card-copy"><p>COMMUNITY</p><h3>Squad Finder</h3><a href="#community" aria-label="Open Squad Finder">›</a><span>Set up your player card and share it with friends.</span></div>
+        </article>
       </div>
     </section>
 
-    <section id="gaming" class="shell section gaming">
-      <div><p class="eyebrow"><span></span> BND GAMING</p><h2>Reaction challenge</h2><p>Start the round, wait for the signal, then hit the button as fast as you can.</p></div>
-      <div class="game">
-        <div class="game-status"><span id="game-label">READY</span><span id="best"></span></div>
-        <button class="button game-button" id="game-button" type="button">Start round</button>
-        <p id="game-result" role="status" aria-live="polite">Your reaction time appears here.</p>
+    <section id="arcade" class="section arcade">
+      <div class="section-head"><div><p class="eyebrow"><span></span> BND ARCADE</p><h2>Train your reflexes</h2></div><p>Personal bests stay on this device.</p></div>
+      <div class="play-grid">
+        <article class="panel game">
+          <h3>Reaction challenge</h3>
+          <p>Wait for the signal. Press as soon as it appears.</p>
+          <div class="game-status"><span id="game-label">READY</span><span id="best"></span></div>
+          <button class="button game-button" id="game-button" type="button">Start round</button>
+          <p id="game-result" role="status">Your reaction time appears here.</p>
+        </article>
+        <article class="panel">
+          <h3>Target rush</h3>
+          <p>Hit highlighted tiles in 15 seconds. Use keys 1–9 when the grid is focused.</p>
+          <div class="game-status"><span id="target-timer">15s</span><span id="target-best"></span></div>
+          <div id="targets" class="target-grid" role="group" aria-label="Target tiles">
+            <button type="button" aria-label="Target 1" disabled></button><button type="button" aria-label="Target 2" disabled></button><button type="button" aria-label="Target 3" disabled></button><button type="button" aria-label="Target 4" disabled></button><button type="button" aria-label="Target 5" disabled></button><button type="button" aria-label="Target 6" disabled></button><button type="button" aria-label="Target 7" disabled></button><button type="button" aria-label="Target 8" disabled></button><button type="button" aria-label="Target 9" disabled></button>
+          </div>
+          <button class="button compact" id="target-start" type="button">Start challenge</button>
+          <p id="target-result" role="status">Ready to play.</p>
+        </article>
       </div>
     </section>
 
-    <section id="studio" class="shell section split">
-      <div><p class="eyebrow"><span></span> THE STUDIO</p><h2>Made in India.</h2></div>
-      <p>BND House brings creators together across gaming, music, film and travel. The studio covers original productions, creator collaborations and projects with brands.</p>
+    <section id="events" class="section">
+      <div class="section-head"><div><p class="eyebrow"><span></span> EVENTS</p><h2>Community formats</h2></div><p>Dates and registration are pending.</p></div>
+      <div class="event-list">
+        <article class="panel event"><span aria-hidden="true">◈</span><div><h3>Open Scrims</h3><p>Practice matches for squads looking to sharpen teamwork.</p></div><strong>Competitive</strong></article>
+        <article class="panel event"><span aria-hidden="true">◉</span><div><h3>Community Queue</h3><p>Casual sessions built for meeting players and learning new games.</p></div><strong>Casual</strong></article>
+        <article class="panel event"><span aria-hidden="true">✦</span><div><h3>Creator Sessions</h3><p>Community-led streams and gaming conversations.</p></div><strong>Creator</strong></article>
+      </div>
     </section>
-    <section id="collaborate" class="shell section split">
-      <div><h2>Collaborate</h2><p>Brand partnerships, creator projects and production enquiries.</p></div>
-      <p>Enquiries will open when the studio’s official contact channel is ready.</p>
+
+    <section id="community" class="section community">
+      <div class="section-head"><div><p class="eyebrow"><span></span> COMMUNITY</p><h2>Find your people</h2></div></div>
+      <div class="play-grid">
+        <article class="panel">
+          <h3>Build a player card</h3><p>Your card stays on this device. Copy it to share it wherever you play.</p>
+          <form id="player-form">
+            <label>Gamer tag<input name="tag" required maxlength="24" placeholder="Your in-game handle"></label>
+            <label>Platform<select name="platform"><option>PC</option><option>Console</option><option>Mobile</option><option>Cross-platform</option></select></label>
+            <label>Play style<select name="style"><option>Competitive</option><option>Casual</option><option>Co-op</option><option>Creator</option></select></label>
+            <button class="button compact" type="submit">Save player card</button>
+          </form>
+        </article>
+        <article class="panel share">
+          <h3>Your squad card</h3><p id="player-card">Save your gamer tag, platform and play style to create a shareable card.</p>
+          <button class="button secondary compact" type="button" id="copy-card" disabled>Copy card</button>
+          <p id="card-status" role="status"></p>
+          <h3>Play together</h3><p>Welcome new players, respect privacy and keep competition fair.</p>
+        </article>
+      </div>
     </section>
   </main>
-  <footer class="shell footer"><a class="brand" href="#" aria-label="BND House home">BND<span>✳</span><small>HOUSE</small></a><small>Independent creative studio · India</small><a href="#main">Back to top ↑</a></footer>
+  <footer class="shell footer"><a class="brand" href="#"><span class="brand-icon" aria-hidden="true">✦</span>BND HOUSE</a><small>Independent creative studio · India</small><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

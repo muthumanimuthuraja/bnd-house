@@ -22,3 +22,11 @@ The site previews a cinematic direction with an indigo palette, lime highlights 
 ## Confidential records
 
 The uploaded planning brief refers to BND-NDA-001. Obtain the authoritative NDA package and approved workflow from the project owner or legal reviewer before mapping clauses, approving consent or signature copy, or enabling document submission. Keep signed agreements and private member information in controlled storage outside the source repository. Archive document versions and verify authorization on each download. Keep NDA execution, project permissions and intellectual property clearance as separate records and decisions.
+
+## BND Arena public redesign
+
+**Context and task.** Build a public gaming and community destination for BND House with an India-first identity and a layout suitable for mobile and desktop players.
+
+**Work delivered.** The redesign uses a violet racing-arena visual direction. The arcade includes two playable games and device-local personal bests. Community features include proposed event formats and a device-local player card that can be copied as text.
+
+**Source boundary.** The supplied complete and detailed NDA PDFs cover internal communications, private gaming sessions, unpublished streams, account access and agreement execution. Keep those materials and any member records in controlled private systems. The public event formats are original product content. Live events, community sign-in, moderation, squad matchmaking and NDA execution require further implementation and approved operational inputs.

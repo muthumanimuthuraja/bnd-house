@@ -1,3 +1,7 @@
+import './community.js';
+import './target-rush.js';
+import { readPreference, writePreference } from './preferences.js';
+
 const filters = document.querySelectorAll('[data-filter]');
 const cards = document.querySelectorAll('[data-category]');
 
@@ -22,7 +26,12 @@ const bestDisplay = document.querySelector('#best');
 let state = 'idle';
 let timer;
 let signalTime;
-let best = Infinity;
+const savedBest = readPreference('reaction-best');
+let best = Number.isFinite(savedBest) && savedBest >= 0 ? savedBest : Infinity;
+
+function showBest() {
+  if (Number.isFinite(best)) bestDisplay.textContent = `BEST ${best} ms`;
+}
 
 function setRound(nextState, nextLabel, buttonText, message) {
   state = nextState;
@@ -31,6 +40,8 @@ function setRound(nextState, nextLabel, buttonText, message) {
   button.textContent = buttonText;
   result.textContent = message;
 }
+
+showBest();
 
 button.addEventListener('click', () => {
   if (state === 'waiting') {
@@ -42,7 +53,8 @@ button.addEventListener('click', () => {
   if (state === 'go') {
     const elapsed = Math.round(performance.now() - signalTime);
     best = Math.min(best, elapsed);
-    bestDisplay.textContent = `BEST ${best} ms`;
+    writePreference('reaction-best', best);
+    showBest();
     setRound('idle', 'ROUND COMPLETE', 'Play again', `Your reaction time was ${elapsed} milliseconds.`);
     return;
   }

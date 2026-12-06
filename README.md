@@ -1,6 +1,6 @@
-# BND House
+# BND Arena
 
-BND House is an India-first independent creative studio covering gaming, film, music and travel. This repository contains the first working public website and gaming experience.
+BND Arena is the public gaming clubhouse from BND House, an India-first independent creative studio. It includes an arcade, community event formats and a shareable player card.
 
 ## Run locally
 
@@ -13,15 +13,13 @@ npm run build
 npm run preview
 ```
 
-The dev server prints its local URL. Vite writes the production build to `dist/`. The current site uses static HTML, CSS and JavaScript and can be hosted by a static web server.
+The dev server prints its local URL. Vite writes the production output to `dist/` for static hosting.
 
-## Included
+## Public build
 
-- Responsive landing page and filterable creative studio showcase
-- Gaming area with a keyboard-playable reaction challenge, false-start detection and a session best
-- Studio and collaboration sections
-- Original generated arena artwork in WebP
+- Filterable gaming discovery with original arena and cover artwork
+- Reaction Challenge and keyboard-enabled Target Rush
+- Device-local personal bests and a player card that can be copied as text
+- Public event format previews. Schedules and registrations require confirmed event information.
 
-Collaboration enquiries require an approved contact channel. The public site currently collects no form submissions. The reaction game keeps its best time in memory for the current page session.
-
-See [Delivery and NDA dependencies](docs/delivery.md) for the remaining product scope and the review decisions needed before implementation.
+Live matchmaking, member accounts and messaging require a shared service and moderation controls. See [Delivery and NDA dependencies](docs/delivery.md) for the private portal scope. The public build contains no NDA documents or member records.
