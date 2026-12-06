@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c10">
+  <meta name="description" content="BND House is an India-first independent creative studio for gaming, music, film and culture.">
+  <title>BND House — Independent Creative Studio</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top shell">
+    <a class="brand" href="#" aria-label="BND House home">BND<span>✳</span><small>HOUSE</small></a>
+    <nav aria-label="Main navigation"><a href="#work">Explore</a><a href="#gaming">Gaming</a><a href="#studio">Studio</a></nav>
+    <a class="top-action" href="#collaborate">Collaborate ↗</a>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-art"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> INDEPENDENT CREATIVE STUDIO · INDIA</p>
+        <h1 id="hero-title">PLAY.<br>CREATE.<br><em>REPEAT.</em></h1>
+        <p>Gaming, film, music and stories from an independent creative house in India.</p>
+        <div class="actions"><a class="button" href="#gaming">Enter Gaming <span aria-hidden="true">↗</span></a><a class="button secondary" href="#work">Explore the studio</a></div>
+      </div>
+    </section>
+
+    <section id="work" class="shell section">
+      <div class="section-head"><h2>Explore the house</h2><div class="filters" role="group" aria-label="Filter creative areas">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="play" aria-pressed="false">Gaming</button>
+        <button type="button" data-filter="media" aria-pressed="false">Media</button>
+      </div></div>
+      <div class="grid">
+        <article class="card violet" data-category="play"><div class="shape" aria-hidden="true">✦</div><p>GAMING & LIVESTREAMS</p><h3>Gaming</h3><p>Explore gaming and try the reaction challenge.</p><a href="#gaming" aria-label="Explore gaming">↗</a></article>
+        <article class="card blue" data-category="media"><div class="shape" aria-hidden="true">◉</div><p>FILM & VIDEO</p><h3>Productions</h3><p>Original film, visual storytelling and creator-led video.</p></article>
+        <article class="card rose" data-category="media"><div class="shape" aria-hidden="true">≋</div><p>MUSIC & AUDIO</p><h3>Music studio</h3><p>Production, sound design and artist collaborations.</p></article>
+        <article class="card green" data-category="media"><div class="shape" aria-hidden="true">✧</div><p>TRAVEL & VLOGS</p><h3>Field notes</h3><p>Travel stories and perspectives from across India.</p></article>
+      </div>
+    </section>
+
+    <section id="gaming" class="shell section gaming">
+      <div><p class="eyebrow"><span></span> BND GAMING</p><h2>Reaction challenge</h2><p>Start the round, wait for the signal, then hit the button as fast as you can.</p></div>
+      <div class="game">
+        <div class="game-status"><span id="game-label">READY</span><span id="best"></span></div>
+        <button class="button game-button" id="game-button" type="button">Start round</button>
+        <p id="game-result" role="status" aria-live="polite">Your reaction time appears here.</p>
+      </div>
+    </section>
+
+    <section id="studio" class="shell section split">
+      <div><p class="eyebrow"><span></span> THE STUDIO</p><h2>Made in India.</h2></div>
+      <p>BND House brings creators together across gaming, music, film and travel. The studio covers original productions, creator collaborations and projects with brands.</p>
+    </section>
+    <section id="collaborate" class="shell section split">
+      <div><h2>Collaborate</h2><p>Brand partnerships, creator projects and production enquiries.</p></div>
+      <p>Enquiries will open when the studio’s official contact channel is ready.</p>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#" aria-label="BND House home">BND<span>✳</span><small>HOUSE</small></a><small>Independent creative studio · India</small><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>
