@@ -4,9 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0811">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
   <link rel="preload" href="/media/neon-hero.webp" as="image">
   <meta name="description" content="BND Arena is an India-first gaming clubhouse. Explore the arcade, discover your next squad and follow BND House community events.">
   <title>BND Arena — Play Beyond</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23150d25'/%3E%3Cpath d='M32 10l5.8 16.2L54 32l-16.2 5.8L32 54l-5.8-16.2L10 32l16.2-5.8z' fill='%23b78aff'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/src/style.css">
   <script type="module" src="/src/main.js"></script>
 </head>
@@ -101,6 +105,7 @@
         <article class="panel share">
           <h3>Your squad card</h3><p id="player-card">Save your gamer tag, platform and play style to create a shareable card.</p>
           <button class="button secondary compact" type="button" id="copy-card" disabled>Copy card</button>
+          <button class="button secondary compact" type="button" id="share-card" disabled>Share card</button>
           <p id="card-status" role="status"></p>
           <h3>Play together</h3><p>Welcome new players, respect privacy and keep competition fair.</p>
         </article>

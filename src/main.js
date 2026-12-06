@@ -2,6 +2,10 @@ import './community.js';
 import './target-rush.js';
 import { readPreference, writePreference } from './preferences.js';
 
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
+}
+
 const filters = document.querySelectorAll('[data-filter]');
 const cards = document.querySelectorAll('[data-category]');
 
