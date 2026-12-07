@@ -6,5 +6,19 @@
   "display": "standalone",
   "background_color": "#0a0811",
   "theme_color": "#0a0811",
-  "icons": []
+  "icons": [
+    {
+      "src": "/media/neon-community.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "en-IN",
+  "dir": "ltr",
+  "categories": [
+    "games",
+    "entertainment",
+    "social"
+  ]
 }
