@@ -30,3 +30,9 @@ The uploaded planning brief refers to BND-NDA-001. Obtain the authoritative NDA 
 **Work delivered.** The redesign uses a violet racing-arena visual direction. The arcade includes two playable games and device-local personal bests. Community features include proposed event formats and a device-local player card that can be copied as text.
 
 **Source boundary.** The supplied complete and detailed NDA PDFs cover internal communications, private gaming sessions, unpublished streams, account access and agreement execution. Keep those materials and any member records in controlled private systems. The public event formats are original product content. Live events, community sign-in, moderation, squad matchmaking and NDA execution require further implementation and approved operational inputs.
+
+## Streaming integration handoff
+
+The public site links to the approved YouTube channel at `https://youtube.com/@blinknextdoor`. Live status, current video, viewer count and replay metadata should come from a server-side YouTube Data API integration. Keep the API key in Hostinger environment variables or a server-side secret store. Never expose it in Vite client code or commit it to Git.
+
+The static front end provides a channel subscribe action, a live-page action and a device-local reminder. Real notifications require a backend with consent, unsubscribe, delivery logs and rate limiting. A live embed should use a server-approved active video ID.
