@@ -1,4 +1,4 @@
-name: Build BND Arena
+name: Build and deploy BND House
 
 on:
   push:
@@ -32,3 +32,20 @@ jobs:
 
       - name: Verify production entrypoint
         run: test -s dist/index.html
+
+      - name: Configure SSH
+        if: github.event_name == 'push'
+        env:
+          HOSTINGER_KEY: ${{ secrets.HOSTINGER_SSH_PRIVATE_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$HOSTINGER_KEY" > ~/.ssh/bndhouse_deploy
+          chmod 600 ~/.ssh/bndhouse_deploy
+          ssh-keyscan -p 65002 46.28.45.92 >> ~/.ssh/known_hosts
+
+      - name: Deploy dist to Hostinger
+        if: github.event_name == 'push'
+        run: |
+          rsync -az --delete \
+            -e "ssh -i ~/.ssh/bndhouse_deploy -p 65002 -o IdentitiesOnly=yes" \
+            dist/ u849866291@46.28.45.92:/home/u849866291/domains/blinknextdoor.online/public_html/
