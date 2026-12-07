@@ -154,3 +154,39 @@ form button { justify-self: start; }
   .event strong { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
+
+/* BND Arena polish: stronger hierarchy, touch feedback and reduced-motion friendly reveals */
+html { scrollbar-color: #6e4a9b #0a0811; }
+body { min-width: 320px; }
+.top { position: sticky; top: 0; z-index: 3; backdrop-filter: blur(14px); background: #0b0913e8; }
+.hero, .broadcast, .card, .panel, .replay-card, .schedule-row { transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+.hero:hover { border-color: #a26be0; box-shadow: 0 0 55px #8e45e934; }
+.card:hover, .panel:hover { border-color: #74549a; box-shadow: 0 12px 35px #06030c88; transform: translateY(-3px); }
+.card-art { transition: transform .35s ease, filter .35s ease; }
+.card:hover .card-art { transform: scale(1.035); filter: saturate(1.16) brightness(1.08); }
+.replay-card:hover { border-color: #a178d1; transform: translateY(-3px); box-shadow: 0 12px 34px #06030c99; }
+.button { box-shadow: 0 8px 20px #5b2b9630; transition: transform .18s ease, background .18s ease, box-shadow .18s ease; }
+.button:hover:not(:disabled), .button:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 25px #8d52d855; }
+.filters button, .target-grid button { min-height: 44px; }
+[data-reveal] { animation: section-in .7s ease both; }
+@keyframes section-in { from { opacity: .35; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (max-width: 760px) {
+  .top { position: sticky; }
+  .top-inner { min-height: 64px; }
+  .top-inner > .button { display: none; }
+  .top nav { scrollbar-width: thin; }
+  .top nav a { min-height: 40px; display: inline-flex; align-items: center; padding-inline: 3px; white-space: nowrap; }
+  .hero { box-shadow: 0 0 30px #8e45e92b; }
+  .hero-content > p:not(.eyebrow) { font-size: .9rem; }
+  .actions .button { flex: 1 1 150px; }
+  .broadcast-grid { padding: 20px; gap: 20px; }
+  .stream-screen { min-height: 190px; }
+  .section-head { align-items: start; }
+  .filters { width: 100%; overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; }
+  .filters button { flex: 0 0 auto; }
+  .card:hover, .panel:hover, .replay-card:hover { transform: none; }
+  .panel { padding: 19px; }
+  .target-grid button { height: 50px; }
+  .footer { align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { [data-reveal] { animation: none; } .hero, .broadcast, .card, .panel, .replay-card, .schedule-row, .button, .card-art { transition: none; } }
