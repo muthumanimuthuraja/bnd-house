@@ -73,6 +73,17 @@ h1 em { color: #c6a5ff; font-style: normal; text-shadow: 0 0 32px #9745fa6b; }
 .schedule-row h3 { font-size: 1.05rem; }
 .schedule-row p { margin-top: 4px; color: var(--muted); font-size: .83rem; }
 .tag { padding: 5px 7px; border: 1px solid #60437e; border-radius: 4px; color: #c5a7e7; font-size: .61rem; letter-spacing: .1em; }
+.replay-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.replay-card { position: relative; isolation: isolate; min-height: 220px; display: flex; align-items: end; padding: 17px; overflow: hidden; border: 1px solid #4b3268; border-radius: 12px; background: linear-gradient(0deg, #0d0815 4%, transparent 75%), var(--replay-image) center / cover; }
+.replay-card::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(120deg, #4c1c7140, transparent 55%); transition: opacity .2s; }
+.replay-card:hover::after { opacity: .4; }
+.replay-one { --replay-image: url('/media/neon-competitive.webp'); }
+.replay-two { --replay-image: url('/media/neon-casual.webp'); }
+.replay-three { --replay-image: url('/media/neon-community.webp'); }
+.replay-card small { color: #d5b7ff; font-size: .62rem; letter-spacing: .14em; }
+.replay-card h3 { margin-top: 5px; font-size: 1.35rem; letter-spacing: -.04em; }
+.replay-card p { margin-top: 5px; color: #d0c3df; font-size: .78rem; }
+.play-chip { position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid #cfadf9; border-radius: 50%; background: #241438cc; color: #e0bfff; font-size: .75rem; }
 .section-head { display: flex; align-items: end; justify-content: space-between; gap: 15px; flex-wrap: wrap; margin-bottom: 17px; }
 .section-head > p { color: var(--muted); font-size: .88rem; }
 h2 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.05; letter-spacing: -.063em; margin-top: 7px; }
@@ -135,6 +146,7 @@ form button { justify-self: start; }
   .broadcast-live span:last-child { font-size: .57rem; }
   .schedule-row { grid-template-columns: 85px 1fr; gap: 9px; }
   .schedule-row .tag { grid-column: 2; justify-self: start; }
+  .replay-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 390px) {
   h1 { font-size: clamp(4.6rem, 21vw, 5.1rem); }
