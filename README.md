@@ -23,3 +23,5 @@ The dev server prints its local URL. Vite writes the production output to `dist/
 - Public event format previews. Schedules and registrations require confirmed event information.
 
 Live matchmaking, member accounts and messaging require a shared service and moderation controls. See [Delivery and NDA dependencies](docs/delivery.md) for the private portal scope. The public build contains no NDA documents or member records.
+
+The server-side YouTube handoff is documented in [docs/youtube.md](docs/youtube.md). It is intentionally kept outside the browser bundle.
