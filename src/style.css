@@ -120,6 +120,7 @@ form button { justify-self: start; }
 #card-status { min-height: 1.55em; }
 .footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; padding-block: 25px; margin-top: 55px; border-top: 1px solid var(--line); color: var(--muted); }
 .footer > a:last-child { font-size: .8rem; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 13px; align-items: center; font-size: .78rem; }
 @media (max-width: 760px) {
   .shell { width: calc(100% - 32px); }
   .top-inner { flex-wrap: wrap; gap: 10px; padding-block: 11px; }
