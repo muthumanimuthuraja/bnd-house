@@ -32,6 +32,13 @@
         <div class="actions"><a class="button" href="#arcade">Enter the arcade <span aria-hidden="true">›</span></a><a class="button secondary" href="#community">Explore community</a></div>
       </div>
     </section>
+    <section id="broadcast" class="broadcast section" aria-labelledby="broadcast-title">
+      <div class="broadcast-live"><span class="live-dot"></span><strong>OFFLINE / NEXT BROADCAST</strong><span id="stream-countdown">STARTING SOON</span></div>
+      <div class="broadcast-grid">
+        <div><p class="eyebrow"><span></span> BND LIVE DESK</p><h2 id="broadcast-title">The lobby is open.</h2><p>When the stream goes live, this is where the drop happens. Watch the feed, join the chat and leave with a new clip to replay.</p><div class="actions"><button class="button" id="notify-stream" type="button">Notify me when live <span aria-hidden="true">›</span></button><a class="button secondary" href="#schedule">See schedule</a></div><p class="micro-status" id="notify-status" role="status"></p></div>
+        <div class="stream-card" aria-label="Upcoming broadcast preview"><div class="stream-screen"><span class="screen-grid"></span><span class="screen-mark">BND<br><em>LIVE</em></span><span class="screen-scan"></span></div><div class="stream-meta"><span><b>UP NEXT</b> Ranked Ready · Session 01</span><span>GLOBAL / EN-IN</span></div></div>
+      </div>
+    </section>
     <section id="discover" class="section">
       <div class="section-head">
         <div><p class="eyebrow"><span></span> DISCOVER</p><h2>Pick your arena</h2></div>
@@ -87,6 +94,15 @@
         <article class="panel event"><span aria-hidden="true">◈</span><div><h3>Open Scrims</h3><p>Practice matches for squads looking to sharpen teamwork.</p></div><strong>Competitive</strong></article>
         <article class="panel event"><span aria-hidden="true">◉</span><div><h3>Community Queue</h3><p>Casual sessions built for meeting players and learning new games.</p></div><strong>Casual</strong></article>
         <article class="panel event"><span aria-hidden="true">✦</span><div><h3>Creator Sessions</h3><p>Community-led streams and gaming conversations.</p></div><strong>Creator</strong></article>
+      </div>
+    </section>
+
+    <section id="schedule" class="section schedule">
+      <div class="section-head"><div><p class="eyebrow"><span></span> BROADCAST SCHEDULE</p><h2>Keep the signal.</h2></div><p>Times are shown in your local region.</p></div>
+      <div class="schedule-list">
+        <article class="schedule-row"><time datetime="2026-12-10T20:30:00+05:30">10 DEC <b>20:30</b></time><div><h3>Ranked Ready</h3><p>Competitive queue · live analysis · audience picks</p></div><span class="tag">LIVE DESK</span></article>
+        <article class="schedule-row"><time datetime="2026-12-12T22:00:00+05:30">12 DEC <b>22:00</b></time><div><h3>Late Night Queue</h3><p>Open lobbies · community squads · music between rounds</p></div><span class="tag">COMMUNITY</span></article>
+        <article class="schedule-row"><time datetime="2026-12-15T19:00:00+05:30">15 DEC <b>19:00</b></time><div><h3>Creator Sessions</h3><p>Behind the setup · creator conversations · highlight review</p></div><span class="tag">STUDIO</span></article>
       </div>
     </section>
 

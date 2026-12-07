@@ -6,6 +6,37 @@ if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
 }
 
+const notifyButton = document.querySelector('#notify-stream');
+const notifyStatus = document.querySelector('#notify-status');
+const countdown = document.querySelector('#stream-countdown');
+let notifyState = readPreference('stream-notify') === true;
+
+function showNotifyState() {
+  notifyButton.textContent = notifyState ? 'Notifications armed ✓' : 'Notify me when live ›';
+  notifyStatus.textContent = notifyState ? 'You’ll see the live signal on this device.' : '';
+  notifyButton.setAttribute('aria-pressed', String(notifyState));
+}
+
+notifyButton.addEventListener('click', async () => {
+  if (!notifyState && 'Notification' in window && Notification.permission === 'default') {
+    await Notification.requestPermission();
+  }
+  notifyState = !notifyState;
+  writePreference('stream-notify', notifyState);
+  showNotifyState();
+});
+showNotifyState();
+
+const broadcastStart = Date.now() + 1000 * 60 * 60 * 26;
+function updateCountdown() {
+  const remaining = Math.max(0, broadcastStart - Date.now());
+  const hours = Math.floor(remaining / 3600000);
+  const minutes = Math.floor((remaining % 3600000) / 60000);
+  countdown.textContent = remaining ? `IN ${hours}H ${minutes}M` : 'LIVE NOW';
+}
+updateCountdown();
+window.setInterval(updateCountdown, 60000);
+
 const filters = document.querySelectorAll('[data-filter]');
 const cards = document.querySelectorAll('[data-category]');
 

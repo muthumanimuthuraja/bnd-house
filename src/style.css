@@ -47,6 +47,31 @@ h1 em { color: #c6a5ff; font-style: normal; text-shadow: 0 0 32px #9745fa6b; }
 .hero-content > p:not(.eyebrow) { max-width: 335px; color: #e5d9f3; line-height: 1.55; font-size: .97rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .section { margin-top: 64px; scroll-margin-top: 18px; }
+.broadcast { border: 1px solid #513271; border-radius: 16px; overflow: hidden; background: #120d1c; box-shadow: 0 0 40px #7e43c91a; }
+.broadcast-live { display: flex; align-items: center; gap: 12px; min-height: 42px; padding: 0 18px; border-bottom: 1px solid #352344; color: #d8c3f6; font-size: .68rem; letter-spacing: .1em; }
+.broadcast-live span:last-child { margin-left: auto; color: #a98ed1; }
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #ff6fbd; box-shadow: 0 0 13px #ff6fbd; }
+.broadcast-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: 30px; align-items: center; padding: clamp(22px, 4vw, 46px); }
+.broadcast-grid h2 { max-width: 430px; margin-block: 9px 10px; }
+.broadcast-grid p:not(.eyebrow):not(.micro-status) { max-width: 450px; color: var(--muted); line-height: 1.55; }
+.micro-status { min-height: 1.2em; margin-top: 10px; color: #bea1e4; font-size: .76rem; }
+.stream-card { border: 1px solid #634487; border-radius: 11px; background: #0d0915; overflow: hidden; }
+.stream-screen { position: relative; isolation: isolate; min-height: 235px; overflow: hidden; display: grid; place-items: center; background: radial-gradient(circle at 50% 45%, #a26bf744, transparent 27%), linear-gradient(135deg, #171024, #321255 52%, #100a18); }
+.stream-screen::before, .stream-screen::after { content: ''; position: absolute; z-index: -1; width: 170%; height: 1px; background: #d49eff66; transform: rotate(-31deg); box-shadow: 0 78px #cb83ff33, 0 -78px #cb83ff33, 0 154px #cb83ff22; }
+.stream-screen::after { transform: rotate(31deg); opacity: .48; }
+.screen-grid { position: absolute; inset: 0; background: linear-gradient(#d99dff13 1px, transparent 1px), linear-gradient(90deg, #d99dff13 1px, transparent 1px); background-size: 29px 29px; transform: perspective(320px) rotateX(55deg) scale(1.5); transform-origin: bottom; }
+.screen-mark { text-align: center; font-size: 2rem; font-weight: 700; letter-spacing: .12em; line-height: .86; text-shadow: 0 0 20px #d5a3ff; }
+.screen-mark em { color: #d2a9ff; font-size: 2.8rem; font-style: normal; }
+.screen-scan { position: absolute; inset: 0; background: linear-gradient(transparent 48%, #ecb9ff19 50%, transparent 52%); background-size: 100% 9px; mix-blend-mode: screen; }
+.stream-meta { display: flex; justify-content: space-between; gap: 10px; padding: 12px 15px; color: #b9a5d0; font-size: .68rem; letter-spacing: .07em; }
+.stream-meta b { color: #e8cfff; margin-right: 6px; }
+.schedule-list { display: grid; gap: 8px; }
+.schedule-row { display: grid; grid-template-columns: 125px 1fr auto; gap: 18px; align-items: center; padding: 17px; border: 1px solid var(--line); border-radius: 10px; background: #120d1b; }
+.schedule-row time { color: #b58cde; font-size: .78rem; letter-spacing: .08em; }
+.schedule-row time b { display: block; margin-top: 3px; color: var(--fg); font-size: 1.25rem; letter-spacing: -.04em; }
+.schedule-row h3 { font-size: 1.05rem; }
+.schedule-row p { margin-top: 4px; color: var(--muted); font-size: .83rem; }
+.tag { padding: 5px 7px; border: 1px solid #60437e; border-radius: 4px; color: #c5a7e7; font-size: .61rem; letter-spacing: .1em; }
 .section-head { display: flex; align-items: end; justify-content: space-between; gap: 15px; flex-wrap: wrap; margin-bottom: 17px; }
 .section-head > p { color: var(--muted); font-size: .88rem; }
 h2 { font-size: clamp(2rem, 4vw, 3.1rem); line-height: 1.05; letter-spacing: -.063em; margin-top: 7px; }
@@ -103,6 +128,11 @@ form button { justify-self: start; }
   .section { margin-top: 46px; }
   .grid { grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr)); }
   .play-grid { grid-template-columns: 1fr; }
+  .broadcast-grid { grid-template-columns: 1fr; }
+  .broadcast-live { font-size: .58rem; }
+  .broadcast-live span:last-child { font-size: .57rem; }
+  .schedule-row { grid-template-columns: 85px 1fr; gap: 9px; }
+  .schedule-row .tag { grid-column: 2; justify-self: start; }
 }
 @media (max-width: 390px) {
   h1 { font-size: clamp(4.6rem, 21vw, 5.1rem); }
